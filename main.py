@@ -1,6 +1,5 @@
 # This allows us to use code from the open-source
 # pygame library throughout this file
-# change test
 import pygame
 
 from constants import *
